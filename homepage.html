@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Mania</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+         }
+        body{
+             position: relative;
+             width: 100%;
+             min-height: 100vh;
+             padding: 0 100px;
+             background-image: url('home.jpg');
+             background-size: cover;       
+             background-position: center;  
+             background-repeat: no-repeat; 
+             overflow: hidden;
+             font-family: "Poppins";
+        }
+       
+
+        #heading{
+            color:#ffffff;
+        }
+
+        #heading::first-letter{
+            font-size:50px;
+            color: red;
+        }
+        .select{
+            width: 350px;
+            height: 400px;
+            background-color: rgba(0,0,0,0.5);
+            border:1px solid #d11414;
+            top: 50%;
+            left: 50%;
+            position: absolute;
+            transform: translate(-50%, -50%);
+
+            display: flex;
+            flex-direction: column;  
+            justify-content: center; 
+            align-items: center;     
+              
+        }
+        .select select{
+            background-color: rgba(255, 253, 253,0.8);
+            width: 250px;
+            height:50px;
+            margin-top: 80pxpx;
+            margin-bottom: 50px;
+            font-family: "Poppins";
+        }
+        .button input {
+           margin-top: 20px; 
+           width: 100px;
+           height: 40px;
+           font-family: "Poppins";
+           border-radius: 15px;
+           font-weight: bolder;
+         }
+
+         .button input:hover{
+            background-color: rgba(255, 0,0,0.8);
+         }
+
+
+        
+        
+    </style>
+</head>
+<body>
+     <header>
+        <h1 id="heading">Movie Mania</h1>
+     </header>
+
+     <div class="select">
+            
+                <select name="" id="select">
+                <option value="" selected disabled>Want to watch?</option>
+                <option value="movies">Movies</option>
+                <option value="kids">Kids</option>
+
+            </select>
+            
+            <div class="button">
+                <input type="submit" value="watch" onclick="go()">
+            </div>
+     </div>
+
+     <script>
+        function go(){
+            var page=document.getElementById("select").value;
+            if(page=='movies'){
+                window.location.href="index.html";
+            }else if(page=='kids'){
+                window.location.href="kids.html";
+            }
+        }
+     </script>
+</body>
+</html>

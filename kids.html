@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Mania</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .content{
+            position: relative;
+            width: 100%;
+            min-height: 100vh;
+            padding: 0 100px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-image: url("moana_back.jpg");  
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            overflow: hidden;
+            transition: 0.5s;
+}
+    </style>
+    
+</head>
+<body>
+    <header>
+        <a href="#" id="logo">Movie Mania</a>
+        <ul class="nav">
+            <li><a href="homepage.html"><i class="fa-solid fa-house"></i></a></li>
+            <li><a href="index.html">Movies</a></li>
+            <li><a href="kids.html">Kids</a></li>
+            <li><a href="list.html">My list</a></li>
+        </ul>
+        <div class="search">
+            <input type="text" name="search" id="find" placeholder="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </header>
+
+    <div class="content" id="content">
+        <div class="poster active">
+            <img src="title1.png" alt="" id="img1">
+            <h4>
+                <span id="year">2024</span><span id="genre">Family/Adventure</span>
+                <span id="duration">1h 40m</span>
+            </h4>
+            <p id="description">
+                After receiving an unexpected call from her wayfinding ancestors, 
+                Moana must journey to the far seas of Oceania and into dangerous, 
+                long-lost waters for an adventure unlike anything she's ever faced.
+            </p>
+            <div class="button">
+                <a href="#"><i class="fa-solid fa-play" aria-hidden="true"></i>Watch Trailer</a>
+                <a href="#" onclick="addToList(index)"><i class="fa-solid fa-plus" aria-hidden="true"></i>My List</a>
+            </div>
+        </div>
+       <div class="other">
+                <a href="#" onclick="prevImage(); return false;">
+                    <i class="fa-solid fa-angle-left"></i>
+                </a>
+
+                <div class="options">
+                    <img id="poster" src="movie1.jpeg" alt="Poster">
+                </div>
+
+                <a href="#" onclick="nextImage(); return false;">
+                    <i class="fa-solid fa-angle-right"></i>
+                </a>
+        </div>
+
+        <ul class="contact">
+            <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+        </ul>
+    </div>
+    <script src="kids_script.js"></script>
+</body>
+</html>
